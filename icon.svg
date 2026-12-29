@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-label="scelta-cad">
+  <rect width="96" height="96" rx="20" fill="#3b2f5c"/>
+  <g fill="none" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M48 78V50"/>
+    <path d="M48 50C48 36 30 38 24 24"/>
+    <path d="M48 50C48 36 66 38 72 24"/>
+    <path d="M48 50V20"/>
+    <path d="M17 31l7-7 8 5M41 26l7-7 7 7M64 29l8-5 7 7"/>
+  </g>
+  <circle cx="48" cy="78" r="6" fill="#f2a33a"/>
+</svg>
