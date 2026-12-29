@@ -29,7 +29,8 @@ Open Maker's own tools come first: only a part drawn there has sliders, keeps it
 2. Read that plugin's page with `read_plugin`, once.
 3. Work in millimetres. In Sculta, start the script with `units("mm")`.
 4. Save STL or 3MF for printing, and STEP when the program can, in the person's Downloads folder. Tell them the full path.
-5. Say once that this part has no sliders in Open Maker, so they ask for changes in words.
+5. Show it in Open Maker: if you have a tool `bring_part`, give it the STEP file's full path, then call `draw` with a program whose `build(p)` returns `brought("the name it gave")`, or a dict of several such parts. Without that tool, skip this step.
+6. Say once that this part has no sliders in Open Maker, so they ask for changes in words.
 
 If the program fails twice in a row, say what it answered, and offer to draw the part with Open Maker's own tools. Never draw one part in two programs.
 
