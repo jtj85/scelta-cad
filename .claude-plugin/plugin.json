@@ -1,6 +1,6 @@
 {
   "name": "scelta-cad",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Tells your AI which program to draw a part with: Open Maker itself, Sculta, OpenSCAD, FreeCAD or SolidCraft.",
   "license": "MIT"
 }

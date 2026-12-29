@@ -18,7 +18,7 @@ Take the first row that fits.
 | A FreeCAD file, a technical drawing, or a strength analysis | FreeCAD, plugin `freecad-auto` |
 | To watch the part being built, or a design with a timeline | SolidCraft, plugin `solidcraft-auto` |
 | A script to read and change themselves, or a `.scad` file | OpenSCAD, plugin `openscad-mcp` |
-| Gears that mesh, or a real screw thread, as the main thing | Sculta, plugin `sculta` |
+| Gears that mesh, or a real screw thread, as the main thing | Sculta, plugin `sculta-auto` |
 | Anything else | Open Maker's own tools |
 
 Open Maker's own tools come first: only a part drawn there has sliders, keeps its versions, and gets the check before printing. Most printed things belong there. A part that merely has a threaded hole or a small gear among other features is "anything else", unless it must fit a bought part.

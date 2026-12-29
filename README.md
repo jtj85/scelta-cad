@@ -25,9 +25,9 @@ The whole page is in [skills/scelta-cad/SKILL.md](skills/scelta-cad/SKILL.md). I
 
 ## Good to know
 
-Open Maker's own list tells the AI to use Sculta and OpenSCAD only when you ask for them. Your AI may follow that instead of this page.
+Open Maker's own list tells the AI to use Sculta and OpenSCAD only when you ask for them, and your AI may follow that instead of this page. For Sculta, add sculta-auto and switch the one from the list off.
 
-It goes well with [freecad-auto](https://github.com/jtj85/freecad-auto) and [solidcraft-auto](https://github.com/jtj85/solidcraft-auto), which open those programs by themselves.
+It goes well with [freecad-auto](https://github.com/jtj85/freecad-auto) and [solidcraft-auto](https://github.com/jtj85/solidcraft-auto), which open those programs by themselves, and with [sculta-auto](https://github.com/jtj85/sculta-auto), which lets the AI choose Sculta by itself.
 
 ## Licence
 
